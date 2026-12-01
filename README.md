@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 166 | 24 |
+| 167 | 24 |
 
 ---
 
@@ -26,13 +26,13 @@
 - [games](#games) (3)
 - [geometry](#geometry) (2)
 - [graphs](#graphs) (1)
-- [greedy](#greedy) (70)
+- [greedy](#greedy) (71)
 - [implementation](#implementation) (54)
 - [interactive](#interactive) (1)
 - [math](#math) (79)
 - [number theory](#number-theory) (17)
 - [probabilities](#probabilities) (1)
-- [sortings](#sortings) (20)
+- [sortings](#sortings) (21)
 - [strings](#strings) (14)
 - [trees](#trees) (1)
 - [two pointers](#two-pointers) (1)
@@ -278,6 +278,7 @@
 | 1593B | [Make it Divisible by 25](https://codeforces.com/contest/1593/problem/B) | 900 | [Python 3](https://github.com/mediwind/PS_Algorithm/blob/HEAD/1593/B%20-%20Make%20it%20Divisible%20by%2025/solution.py) |
 | 1593C | [Save More Mice](https://codeforces.com/contest/1593/problem/C) | 1000 | [Python 3](https://github.com/mediwind/PS_Algorithm/blob/HEAD/1593/C%20-%20Save%20More%20Mice/solution.py) |
 | 1604A | [Era](https://codeforces.com/contest/1604/problem/A) | 800 | [Python 3](https://github.com/mediwind/PS_Algorithm/blob/HEAD/1604/A%20-%20Era/solution.py) |
+| 1605B | [Reverse Sort](https://codeforces.com/contest/1605/problem/B) | 1000 | [Python 3](https://github.com/mediwind/PS_Algorithm/blob/HEAD/1605/B%20-%20Reverse%20Sort/solution.py) |
 | 1609A | [Divide and Multiply](https://codeforces.com/contest/1609/problem/A) | 900 | [Python 3](https://github.com/mediwind/PS_Algorithm/blob/HEAD/1609/A%20-%20Divide%20and%20Multiply/solution.py) |
 | 1612B | [Special Permutation](https://codeforces.com/contest/1612/problem/B) | 900 | [Python 3](https://github.com/mediwind/PS_Algorithm/blob/HEAD/1612/B%20-%20Special%20Permutation/solution.py) |
 | 1613B | [Absent Remainder](https://codeforces.com/contest/1613/problem/B) | 1000 | [Python 3](https://github.com/mediwind/PS_Algorithm/blob/HEAD/1613/B%20-%20Absent%20Remainder/solution.py) |
@@ -484,6 +485,7 @@
 | 1497A | [Meximization](https://codeforces.com/contest/1497/problem/A) | 800 | [Python 3](https://github.com/mediwind/PS_Algorithm/blob/HEAD/1497/A%20-%20Meximization/solution.py) |
 | 1501B | [Napoleon Cake](https://codeforces.com/contest/1501/problem/B) | 900 | [Python 3](https://github.com/mediwind/PS_Algorithm/blob/HEAD/1501/B%20-%20Napoleon%20Cake/solution.py) |
 | 1535B | [Array Reodering](https://codeforces.com/contest/1535/problem/B) | 900 | [Python 3](https://github.com/mediwind/PS_Algorithm/blob/HEAD/1535/B%20-%20Array%20Reodering/solution.py) |
+| 1605B | [Reverse Sort](https://codeforces.com/contest/1605/problem/B) | 1000 | [Python 3](https://github.com/mediwind/PS_Algorithm/blob/HEAD/1605/B%20-%20Reverse%20Sort/solution.py) |
 | 1607C | [Minimum Extraction](https://codeforces.com/contest/1607/problem/C) | 1000 | [Python 3](https://github.com/mediwind/PS_Algorithm/blob/HEAD/1607/C%20-%20Minimum%20Extraction/solution.py) |
 | 1613B | [Absent Remainder](https://codeforces.com/contest/1613/problem/B) | 1000 | [Python 3](https://github.com/mediwind/PS_Algorithm/blob/HEAD/1613/B%20-%20Absent%20Remainder/solution.py) |
 | 1617A | [Forbidden Subsequence](https://codeforces.com/contest/1617/problem/A) | 800 | [Python 3](https://github.com/mediwind/PS_Algorithm/blob/HEAD/1617/A%20-%20Forbidden%20Subsequence/solution.py) |
